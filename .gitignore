@@ -1,0 +1,8 @@
+﻿*
+!.gitignore
+!README.md
+!LICENSE
+!jarvis.py
+!jarvis_agent.py
+!jarvis_memory.py
+!jarvis_tasks.py
